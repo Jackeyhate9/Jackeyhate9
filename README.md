@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm chenyuan 👋
 
-<!--
-**Jackeyhate9/Jackeyhate9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **local-first AI tools for creators** — pipelines that run on your own GPU instead of someone else's cloud bill.
 
-Here are some ideas to get you started:
+5 years in new-media operations, now building one-person AI production systems: short-video automation, long-form writing memory, and real-time generative music.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I can build for you
+
+- 🎬 **AI short-video pipelines** — script → voice → footage matching → subtitles → batch variants, fully local (Ollama + ComfyUI + VoxCPM2)
+- ✍️ **AI writing systems** — structured story memory, consistency checks, long-context orchestration for novels & scripts
+- 🎵 **Real-time generative media** — local inference optimization and desktop AI apps (RTX-class GPUs)
+- 🛠️ **Custom local AI deployment** — private, offline-capable tools for teams that can't send data to the cloud
+
+## Featured projects
+
+- **[StoryMemory Studio](https://github.com/Jackeyhate9/StoryMemory-Studio)** — local-first AI writing control center for long-form fiction: structured story memory, consistency checks, IP adaptation. Windows release available.
+- **[Magenta Fluid Studio](https://github.com/Jackeyhate9/magenta-fluid-studio)** — 100% local real-time AI music player: Magenta RealTime 3 on GPU + a 0-VRAM CPU "AI director".
+- **[MoneyPrinterTurbo-LocalCN](https://github.com/Jackeyhate9/MoneyPrinterTurbo-LocalCN)** — local-first short-video generator with script-aware footage matching and voice cloning.
+
+## Work with me
+
+Open for freelance projects and custom builds. Based in Beijing (UTC+8), async-friendly, written communication preferred.
+
+📬 Reach me by opening an issue on any repo above, or via my GitHub profile.
