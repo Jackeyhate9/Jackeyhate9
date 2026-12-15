@@ -21,4 +21,4 @@ I build **local-first AI tools for creators** — pipelines that run on your own
 
 Open for freelance projects and custom builds. Based in Beijing (UTC+8), async-friendly, written communication preferred.
 
-📬 Reach me by opening an issue on any repo above, or via my GitHub profile.
+📧 [chen7yuan@gmail.com](mailto:chen7yuan@gmail.com) — or open an issue on any repo above.
