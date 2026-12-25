@@ -22,3 +22,6 @@ I build **local-first AI tools for creators** — pipelines that run on your own
 Open for freelance projects and custom builds. Based in Beijing (UTC+8), async-friendly, written communication preferred.
 
 📧 [chen7yuan@gmail.com](mailto:chen7yuan@gmail.com) — or open an issue on any repo above.
+
+☁️ No local GPU? Run my tools on Tencent Cloud: https://www.tencentcloud.com/act/pro/cvm?from=30721&intl_cps_key=b3404d5ac10d2684e505b4ea07945bfd (affiliate link)
+
